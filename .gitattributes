@@ -1,0 +1,24 @@
+# Only normalise text formats we author — vendored library assets stay byte-exact.
+*.php text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.htaccess text eol=lf
+*.svg text eol=lf
+*.sql text eol=lf
+
+# Binary / vendor fonts and metrics
+*.afm binary
+*.pfb binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.zip binary

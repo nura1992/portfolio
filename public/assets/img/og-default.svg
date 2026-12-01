@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Nura — Fullstack and product engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071730"/><stop offset=".55" stop-color="#0b2545"/><stop offset="1" stop-color="#123a6b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".8" cy=".15" r=".9">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".55"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g fill="none" stroke="#60a5fa" stroke-opacity=".18">
+    <circle cx="1010" cy="120" r="180"/><circle cx="1010" cy="120" r="120"/><circle cx="1010" cy="120" r="60"/>
+  </g>
+  <text x="90" y="250" font-family="Sora,system-ui,sans-serif" font-size="34" fill="#60a5fa" letter-spacing="6">FULLSTACK • PRODUCT • DATA</text>
+  <text x="88" y="350" font-family="Sora,system-ui,sans-serif" font-size="86" font-weight="700" fill="#ffffff">Nura</text>
+  <text x="90" y="425" font-family="Inter,system-ui,sans-serif" font-size="34" fill="#c7d7ef">Fullstack engineer building revenue systems</text>
+  <rect x="90" y="480" width="220" height="56" rx="14" fill="#2563eb"/>
+  <text x="200" y="517" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="600" fill="#fff" text-anchor="middle">View portfolio</text>
+</svg>

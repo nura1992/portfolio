@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Article cover placeholder">
+  <rect width="800" height="500" fill="#f5f8fd"/>
+  <g stroke="#dbe4f1" stroke-width="2"><path d="M0 100h800M0 200h800M0 300h800M0 400h800"/><path d="M100 0v500M200 0v500M300 0v500M400 0v500M500 0v500M600 0v500M700 0v500"/></g>
+  <rect x="80" y="90" width="640" height="320" rx="20" fill="#0b2545"/>
+  <rect x="120" y="140" width="360" height="22" rx="11" fill="#60a5fa"/>
+  <rect x="120" y="184" width="270" height="14" rx="7" fill="#3b6fa8"/>
+  <rect x="120" y="214" width="320" height="14" rx="7" fill="#3b6fa8"/>
+  <rect x="120" y="270" width="150" height="42" rx="12" fill="#2563eb"/>
+  <circle cx="620" cy="300" r="60" fill="none" stroke="#2563eb" stroke-width="3" opacity=".7"/>
+  <text x="400" y="465" font-family="Inter,system-ui,sans-serif" font-size="20" fill="#8ba0bb" text-anchor="middle">nura — writing</text>
+</svg>

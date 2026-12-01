@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-dev-tools",
+  "private": true,
+  "type": "module",
+  "description": "Optional helpers for development. The application itself needs no Node.js.",
+  "scripts": {
+    "serve": "bash ./serve.sh 8000"
+  }
+}
