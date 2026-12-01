@@ -1,0 +1,15 @@
+# Root rewrite for hosts whose document root is the project root.
+# If you can, point the document root at /public instead and ignore this file.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Never expose application sources or storage
+    RewriteRule ^(config|database|includes|resources|routes|services|storage|tools|vendor|core|controllers|models|docs)(/|$) - [F,L]
+
+    # Admin dashboard entry point
+    RewriteRule ^admin(/.*)?$ admin/index.php [L,QSA]
+
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+Options -Indexes

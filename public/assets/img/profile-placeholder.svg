@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <circle cx="200" cy="158" r="64" fill="#c7d7ef" opacity=".92"/>
+  <path d="M200 240c-74 0-124 42-134 112h268c-10-70-60-112-134-112z" fill="#c7d7ef" opacity=".92"/>
+  <text x="200" y="382" font-family="Sora,system-ui,sans-serif" font-size="22" fill="#eaf1fb" text-anchor="middle" opacity=".8">Nura</text>
+</svg>

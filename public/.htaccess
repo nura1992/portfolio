@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Public website rewrite rules
+# ---------------------------------------------------------------------------
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # Block direct access to the application sources if the document root
+    # is misconfigured to the project root instead of /public.
+    RewriteRule ^(app|config|database|includes|resources|routes|services|storage|tools|vendor|core|controllers)(/|$) - [F,L]
+
+    # Admin dashboard lives outside /public (../admin/index.php)
+    RewriteRule ^admin/?$ ../admin/index.php [L,QSA]
+    RewriteRule ^admin/(.*)$ ../admin/index.php [L,QSA]
+
+    # Serve existing files and directories directly (assets, uploads)
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Send everything else to the front controller
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+# Basic hardening headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Deny access to dot files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+ErrorDocument 404 /index.php

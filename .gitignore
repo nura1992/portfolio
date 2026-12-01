@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------------------
+# Nura Portfolio & CMS — repository ignore rules
+# ---------------------------------------------------------------------------
+# Local environment configuration (contains database credentials)
+/config/config.local.php
+/config/*.local.php
+
+# Runtime storage (uploads, backups, logs, sessions, caches)
+/storage/*
+!/storage/.gitkeep
+!/storage/logs/.gitkeep
+!/storage/backups/.gitkeep
+!/storage/cache/.gitkeep
+!/storage/sessions/.gitkeep
+!/storage/dompdf/.gitkeep
+!/storage/tmp/.gitkeep
+
+# User generated uploads
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/.htaccess
+
+# Dev runner dependencies
+/tools/dev/node_modules/
+/tools/dev/package-lock.json
+
+# Tooling / OS noise
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.idea/
+.vscode/
+node_modules/
+.php-cs-fixer.cache
+
+# Local backups produced by the admin Backup module are stored in
+# storage/backups (ignored above). Never commit database dumps.
+*.sql.gz
